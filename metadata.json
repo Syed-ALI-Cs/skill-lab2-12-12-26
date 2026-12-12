@@ -1,0 +1,6 @@
+{
+  "name": "InvoiceIQ",
+  "description": "AI-powered invoice and receipt data extraction, Zod schema validation, and arithmetic verification dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
